@@ -19,29 +19,29 @@ Gosto de aprender na prática, desenvolver projetos e transformar ideias em solu
 
 <img src="assets/title-skills-v2.svg" alt="skills & technologies" height="29" />
 
-<table width="100%">
+<table>
   <tr>
-    <td width="33%" align="center" valign="top">
-      <h3 align="center">Development</h3>
-      <img src="assets/badges/html5.svg" alt="HTML5" height="26" />&nbsp;&nbsp;&nbsp;
+    <td width="33%" align="left" valign="top">
+      <h3 align="left">Development</h3>
+      <img src="assets/badges/html5.svg" alt="HTML5" height="26" />
       <img src="assets/badges/css3.svg" alt="CSS3" height="26" />
-      <br><br><br>
-      <img src="assets/badges/javascript.svg" alt="JavaScript" height="26" />&nbsp;&nbsp;&nbsp;
+      <br><br>
+      <img src="assets/badges/javascript.svg" alt="JavaScript" height="26" />
       <img src="assets/badges/python.svg" alt="Python" height="26" />
-      <br><br><br>
-      <img src="assets/badges/c.svg" alt="C" height="26" />&nbsp;&nbsp;&nbsp;
+      <br><br>
+      <img src="assets/badges/c.svg" alt="C" height="26" />
       <img src="assets/badges/sql.svg" alt="SQL" height="26" />
     </td>
-    <td width="33%" align="center" valign="top">
-      <h3 align="center">Design</h3>
-      <img src="assets/badges/figma.svg" alt="Figma" height="26" />&nbsp;&nbsp;&nbsp;
+    <td width="33%" align="left" valign="top">
+      <h3 align="left">Design</h3>
+      <img src="assets/badges/figma.svg" alt="Figma" height="26" />
       <img src="assets/badges/canva.svg" alt="Canva" height="26" />
-      <br><br><br>
+      <br><br>
       <img src="assets/badges/uxui.svg" alt="UX/UI" height="26" />
     </td>
-    <td width="34%" align="center" valign="top">
-      <h3 align="center">Tools</h3>
-      <img src="assets/badges/github.svg" alt="GitHub" height="26" />&nbsp;&nbsp;&nbsp;
+    <td width="34%" align="left" valign="top">
+      <h3 align="left">Tools</h3>
+      <img src="assets/badges/github.svg" alt="GitHub" height="26" />
       <img src="assets/badges/vscode.svg" alt="VS Code" height="26" />
     </td>
   </tr>
@@ -54,7 +54,7 @@ Gosto de aprender na prática, desenvolver projetos e transformar ideias em solu
 <table>
   <tr>
     <td width="8%" align="center" valign="middle">
-      <img src="assets/project-heart-v2.svg" alt="" width="28" height="24" />
+      <img src="assets/project-heart.svg" alt="" width="48" height="28" />
     </td>
     <td valign="middle">
       <h3>Petal House</h3>
@@ -65,7 +65,7 @@ Gosto de aprender na prática, desenvolver projetos e transformar ideias em solu
   </tr>
   <tr>
     <td align="center" valign="middle">
-      <img src="assets/project-heart-v2.svg" alt="" width="28" height="24" />
+      <img src="assets/project-heart.svg" alt="" width="48" height="28" />
     </td>
     <td valign="middle">
       <h3>AlimentaAção</h3>
