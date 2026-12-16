@@ -1,13 +1,13 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" alt="hello world - Kamily" width="640" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v2.svg">
+    <img src="assets/banner-light-v2.svg" alt="hello world - Kamily" width="640" />
   </picture>
 </div>
 
 <br>
 
-<img src="assets/title-about.svg" alt="about me" height="29" />
+<img src="assets/title-about-v2.svg" alt="about me" height="29" />
 
 Sou estudante de **Análise e Desenvolvimento de Sistemas** e estou construindo minha trajetória na área de tecnologia.
 Tenho interesse em desenvolvimento web, criação de interfaces e experiência do usuário.
@@ -17,7 +17,7 @@ Gosto de aprender na prática, desenvolver projetos e transformar ideias em solu
 
 <br>
 
-<img src="assets/title-skills.svg" alt="skills & technologies" height="29" />
+<img src="assets/title-skills-v2.svg" alt="skills & technologies" height="29" />
 
 <table>
   <tr>
@@ -49,7 +49,7 @@ Gosto de aprender na prática, desenvolver projetos e transformar ideias em solu
 
 <br>
 
-<img src="assets/title-projects.svg" alt="projects" height="29" />
+<img src="assets/title-projects-v2.svg" alt="projects" height="29" />
 
 <table>
   <tr>
@@ -78,7 +78,7 @@ Gosto de aprender na prática, desenvolver projetos e transformar ideias em solu
 
 <br>
 
-<img src="assets/title-stats.svg" alt="github stats" height="29" />
+<img src="assets/title-stats-v2.svg" alt="github stats" height="29" />
 
 <div align="center">
   <picture>
