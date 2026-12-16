@@ -11,7 +11,8 @@
 
 Sou estudante de **Análise e Desenvolvimento de Sistemas** e futura desenvolvedora Web Front-End. Tenho interesse em tecnologia, especialmente na criação de sites e interfaces. Busco aprimorar meus conhecimentos na área e explorar outros campos da TI, como Back-end, ampliando minha visão sobre o desenvolvimento de software.
 
-Também tenho conhecimentos em design gráfico, especialmente na criação de interfaces, identidade visual e experiências digitais, além de UI/UX Design. Gosto de unir criatividade e tecnologia em meus projetos.
+Também tenho conhecimentos em design gráfico, com foco na criação de interfaces, identidade visual e experiências digitais, além de UI/UX Design. Gosto de unir criatividade e tecnologia em meus projetos.
+
 <br>
 
 <img src="assets/title-skills-v2.svg" alt="skills & technologies" height="29" />
