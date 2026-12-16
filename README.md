@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v2.svg">
-    <img src="assets/banner-light-v2.svg" alt="hello world - Kamily" width="640" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v3.svg">
+    <img src="assets/banner-light-v3.svg" alt="hello world - Kamily" width="640" />
   </picture>
 </div>
 
@@ -54,7 +54,7 @@ Gosto de aprender na prática, desenvolver projetos e transformar ideias em solu
 <table>
   <tr>
     <td width="8%" align="center" valign="middle">
-      <img src="https://img.shields.io/badge/%3C%2F%3E-DD8699?style=for-the-badge" />
+      <img src="assets/project-heart.svg" alt="" width="48" height="28" />
     </td>
     <td valign="middle">
       <h3>Petal House</h3>
@@ -65,7 +65,7 @@ Gosto de aprender na prática, desenvolver projetos e transformar ideias em solu
   </tr>
   <tr>
     <td align="center" valign="middle">
-      <img src="https://img.shields.io/badge/%3C%2F%3E-DD8699?style=for-the-badge" />
+      <img src="assets/project-heart.svg" alt="" width="48" height="28" />
     </td>
     <td valign="middle">
       <h3>AlimentaAção</h3>
