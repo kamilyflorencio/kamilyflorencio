@@ -1,13 +1,13 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" alt="hello world - Kamily" width="100%" />
+    <img src="assets/banner-light.svg" alt="hello world - Kamily" width="640" />
   </picture>
 </div>
 
 <br>
 
-<img src="assets/title-about.svg" alt="about me" height="38" />
+<img src="assets/title-about.svg" alt="about me" height="29" />
 
 Sou estudante de **Análise e Desenvolvimento de Sistemas** e estou construindo minha trajetória na área de tecnologia.
 Tenho interesse em desenvolvimento web, criação de interfaces e experiência do usuário.
@@ -17,7 +17,7 @@ Gosto de aprender na prática, desenvolver projetos e transformar ideias em solu
 
 <br>
 
-<img src="assets/title-skills.svg" alt="skills & technologies" height="38" />
+<img src="assets/title-skills.svg" alt="skills & technologies" height="29" />
 
 <table>
   <tr>
@@ -49,7 +49,7 @@ Gosto de aprender na prática, desenvolver projetos e transformar ideias em solu
 
 <br>
 
-<img src="assets/title-projects.svg" alt="projects" height="38" />
+<img src="assets/title-projects.svg" alt="projects" height="29" />
 
 <table>
   <tr>
@@ -78,7 +78,7 @@ Gosto de aprender na prática, desenvolver projetos e transformar ideias em solu
 
 <br>
 
-<img src="assets/title-stats.svg" alt="github stats" height="38" />
+<img src="assets/title-stats.svg" alt="github stats" height="29" />
 
 <div align="center">
   <picture>
@@ -93,14 +93,5 @@ Gosto de aprender na prática, desenvolver projetos e transformar ideias em solu
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=kamilyflorencio&hide_border=true&background=1B1218&ring=DD8699&fire=DD8699&currStreakNum=F3D9DF&sideNums=F3D9DF&currStreakLabel=DD8699&sideLabels=DD8699&dates=C9A3AD">
     <img src="https://streak-stats.demolab.com/?user=kamilyflorencio&hide_border=true&background=FFF6F8&ring=DD8699&fire=DD8699&currStreakNum=7A4A57&sideNums=7A4A57&currStreakLabel=DD8699&sideLabels=DD8699&dates=B08A95" alt="Sequência de contribuições" width="60%" />
-  </picture>
-</div>
-
-<br>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-    <img src="assets/footer-light.svg" alt="Obrigada pela visita!" width="100%" />
   </picture>
 </div>
