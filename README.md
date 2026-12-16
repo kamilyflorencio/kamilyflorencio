@@ -1,29 +1,23 @@
 <div align="center">
-  <img src="assets/header-kamily.png" alt="Oi, sou a Kamily!" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner-light.svg" alt="hello world - Kamily" width="100%" />
+  </picture>
 </div>
 
 <br>
 
-<table>
-  <tr>
-    <td width="62%" valign="middle">
-      <h2>About Me</h2>
-      <p>
-        Sou estudante de <strong>Análise e Desenvolvimento de Sistemas</strong> e estou construindo minha trajetória na área de tecnologia, com o objetivo de me tornar desenvolvedora web.
-      </p>
-      <p>
-        Meu interesse também envolve design gráfico e criação visual, áreas que complementam minha visão sobre o desenvolvimento de soluções digitais. Gosto de explorar novas ferramentas, conhecer diferentes tecnologias e descobrir cada vez mais possibilidades dentro da área de TI.
-      </p>
-    </td>
-    <td width="38%" align="center" valign="middle">
-      <img src="assets/cat.png" alt="Gatinho pixel art roxo" width="250" />
-    </td>
-  </tr>
-</table>
+<img src="assets/title-about.svg" alt="about me" height="38" />
+
+Sou estudante de **Análise e Desenvolvimento de Sistemas** e estou construindo minha trajetória na área de tecnologia.
+Tenho interesse em desenvolvimento web, criação de interfaces e experiência do usuário.
+
+Atualmente, estudo HTML, CSS, JavaScript, Python, C e SQL, além de explorar ferramentas de design como Figma e Canva.
+Gosto de aprender na prática, desenvolver projetos e transformar ideias em soluções digitais.
 
 <br>
 
-<h2 align="left">Skills &amp; Technologies</h2>
+<img src="assets/title-skills.svg" alt="skills & technologies" height="38" />
 
 <table>
   <tr>
@@ -55,12 +49,12 @@
 
 <br>
 
-<h2 align="left">Projects</h2>
+<img src="assets/title-projects.svg" alt="projects" height="38" />
 
 <table>
   <tr>
     <td width="8%" align="center" valign="middle">
-      <img src="https://img.shields.io/badge/%3C%2F%3E-8B4DE8?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/%3C%2F%3E-DD8699?style=for-the-badge" />
     </td>
     <td valign="middle">
       <h3>Petal House</h3>
@@ -71,7 +65,7 @@
   </tr>
   <tr>
     <td align="center" valign="middle">
-      <img src="https://img.shields.io/badge/%3C%2F%3E-8B4DE8?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/%3C%2F%3E-DD8699?style=for-the-badge" />
     </td>
     <td valign="middle">
       <h3>AlimentaAção</h3>
@@ -84,6 +78,29 @@
 
 <br>
 
+<img src="assets/title-stats.svg" alt="github stats" height="38" />
+
 <div align="center">
-  <img src="assets/footer-kamily.png" alt="Obrigada pela visita!" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=kamilyflorencio&show_icons=true&hide_border=true&title_color=DD8699&icon_color=DD8699&ring_color=DD8699&text_color=F3D9DF&bg_color=1B1218">
+    <img src="https://github-readme-stats.vercel.app/api?username=kamilyflorencio&show_icons=true&hide_border=true&title_color=DD8699&icon_color=DD8699&ring_color=DD8699&text_color=7A4A57&bg_color=FFF6F8" alt="Estatísticas do GitHub da Kamily" height="165" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kamilyflorencio&layout=compact&hide_border=true&title_color=DD8699&text_color=F3D9DF&bg_color=1B1218">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kamilyflorencio&layout=compact&hide_border=true&title_color=DD8699&text_color=7A4A57&bg_color=FFF6F8" alt="Linguagens mais usadas" height="165" />
+  </picture>
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=kamilyflorencio&hide_border=true&background=1B1218&ring=DD8699&fire=DD8699&currStreakNum=F3D9DF&sideNums=F3D9DF&currStreakLabel=DD8699&sideLabels=DD8699&dates=C9A3AD">
+    <img src="https://streak-stats.demolab.com/?user=kamilyflorencio&hide_border=true&background=FFF6F8&ring=DD8699&fire=DD8699&currStreakNum=7A4A57&sideNums=7A4A57&currStreakLabel=DD8699&sideLabels=DD8699&dates=B08A95" alt="Sequência de contribuições" width="60%" />
+  </picture>
+</div>
+
+<br>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+    <img src="assets/footer-light.svg" alt="Obrigada pela visita!" width="100%" />
+  </picture>
 </div>
