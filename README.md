@@ -52,7 +52,7 @@ Também tenho conhecimentos em design gráfico, com foco em comunicação visual
 <table width="100%">
   <tr>
     <td width="8%" align="center" valign="middle">
-      <img src="assets/project-heart-v2.svg" alt="" width="28" height="22" />
+      <img src="assets/project-heart-v2.svg" alt="" width="28" height="20" />
     </td>
     <td valign="middle">
       <h3>Petal House</h3>
@@ -63,7 +63,7 @@ Também tenho conhecimentos em design gráfico, com foco em comunicação visual
   </tr>
   <tr>
     <td align="center" valign="middle">
-      <img src="assets/project-heart-v2.svg" alt="" width="28" height="22" />
+      <img src="assets/project-heart-v2.svg" alt="" width="28" height="20" />
     </td>
     <td valign="middle">
       <h3>AlimentaAção</h3>
