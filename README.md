@@ -9,11 +9,9 @@
 
 <img src="assets/title-about-v2.svg" alt="about me" height="29" />
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas** e estou construindo minha trajetória na área de tecnologia.
-Tenho interesse em desenvolvimento web, criação de interfaces e experiência do usuário.
+Sou estudante de **Análise e Desenvolvimento de Sistemas** e desenvolvedora Web Front-end em formação. Tenho interesse na criação de sites e interfaces e busco ampliar meus conhecimentos em outras áreas da TI, como Back-end.
 
-Atualmente, estudo HTML, CSS, JavaScript, Python, C e SQL, além de explorar ferramentas de design como Figma e Canva.
-Gosto de aprender na prática, desenvolver projetos e transformar ideias em soluções digitais.
+Também tenho conhecimentos em design gráfico, com foco em comunicação visual, materiais gráficos e identidades visuais. Gosto dessa área e pretendo continuar aprimorando minhas habilidades, explorando também UI/UX Design.
 
 <br>
 
