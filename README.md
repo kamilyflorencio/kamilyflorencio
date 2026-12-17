@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v3.svg">
-    <img src="assets/banner-light-v3.svg" alt="hello world - Kamily" width="640" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v4.svg">
+    <img src="assets/banner-light-v4.svg" alt="hello world - Kamily" width="640" />
   </picture>
 </div>
 
@@ -9,49 +9,49 @@
 
 <img src="assets/title-about-v2.svg" alt="about me" height="29" />
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas** e futura desenvolvedora Web Front-End. Tenho interesse em tecnologia, especialmente na criação de sites e interfaces. Busco aprimorar meus conhecimentos na área e explorar outros campos da TI, como Back-end, ampliando minha visão sobre o desenvolvimento de software.
+Sou estudante de **Análise e Desenvolvimento de Sistemas** e estou construindo minha trajetória na área de tecnologia.
+Tenho interesse em desenvolvimento web, criação de interfaces e experiência do usuário.
 
-Também tenho conhecimentos em design gráfico, com foco na criação de interfaces, identidade visual e experiências digitais, além de UI/UX Design. Gosto de unir criatividade e tecnologia em meus projetos.
+Atualmente, estudo HTML, CSS, JavaScript, Python, C e SQL, além de explorar ferramentas de design como Figma e Canva.
+Gosto de aprender na prática, desenvolver projetos e transformar ideias em soluções digitais.
 
 <br>
 
 <img src="assets/title-skills-v2.svg" alt="skills & technologies" height="29" />
 
-<div align="center">
-<table>
+<table width="100%">
   <tr>
-    <td width="33%" align="center" valign="top">
-      <h3 align="center">Development</h3>
-      <img src="assets/badges/html5.svg" alt="HTML5" height="26" />
+    <td width="33%" align="left" valign="top">
+      <h3 align="left">Development</h3>
+      <img src="assets/badges/html5.svg" alt="HTML5" height="26" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
       <img src="assets/badges/css3.svg" alt="CSS3" height="26" />
-      <br><br>
-      <img src="assets/badges/javascript.svg" alt="JavaScript" height="26" />
+      <br><br><br>
+      <img src="assets/badges/javascript.svg" alt="JavaScript" height="26" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
       <img src="assets/badges/python.svg" alt="Python" height="26" />
-      <br><br>
-      <img src="assets/badges/c.svg" alt="C" height="26" />
+      <br><br><br>
+      <img src="assets/badges/c.svg" alt="C" height="26" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
       <img src="assets/badges/sql.svg" alt="SQL" height="26" />
     </td>
-    <td width="33%" align="center" valign="top">
-      <h3 align="center">Design</h3>
-      <img src="assets/badges/figma.svg" alt="Figma" height="26" />
+    <td width="33%" align="left" valign="top">
+      <h3 align="left">Design</h3>
+      <img src="assets/badges/figma.svg" alt="Figma" height="26" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
       <img src="assets/badges/canva.svg" alt="Canva" height="26" />
-      <br><br>
+      <br><br><br>
       <img src="assets/badges/uxui.svg" alt="UX/UI" height="26" />
     </td>
-    <td width="34%" align="center" valign="top">
-      <h3 align="center">Tools</h3>
-      <img src="assets/badges/github.svg" alt="GitHub" height="26" />
+    <td width="34%" align="left" valign="top">
+      <h3 align="left">Tools</h3>
+      <img src="assets/badges/github.svg" alt="GitHub" height="26" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
       <img src="assets/badges/vscode.svg" alt="VS Code" height="26" />
     </td>
   </tr>
 </table>
-</div>
 
 <br>
 
 <img src="assets/title-projects-v2.svg" alt="projects" height="29" />
 
-<table>
+<table width="100%">
   <tr>
     <td width="8%" align="center" valign="middle">
       <img src="assets/project-heart-v2.svg" alt="" width="28" height="24" />
