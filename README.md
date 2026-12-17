@@ -7,7 +7,7 @@
 
 <br>
 
-<img src="assets/title-about-v2.svg" alt="about me" height="29" />
+<img src="assets/title-about-v2.svg" alt="about me" height="27" />
 
 Sou estudante de **Análise e Desenvolvimento de Sistemas** e desenvolvedora Web Front-end em formação. Tenho interesse na criação de sites e interfaces e busco ampliar meus conhecimentos em outras áreas da TI, como Back-end.
 
@@ -15,7 +15,7 @@ Também tenho conhecimentos em design gráfico, com foco em comunicação visual
 
 <br>
 
-<img src="assets/title-skills-v2.svg" alt="skills & technologies" height="29" />
+<img src="assets/title-skills-v2.svg" alt="skills & technologies" height="27" />
 
 <table width="100%">
   <tr>
@@ -47,7 +47,7 @@ Também tenho conhecimentos em design gráfico, com foco em comunicação visual
 
 <br>
 
-<img src="assets/title-projects-v2.svg" alt="projects" height="29" />
+<img src="assets/title-projects-v2.svg" alt="projects" height="27" />
 
 <table width="100%">
   <tr>
@@ -76,7 +76,7 @@ Também tenho conhecimentos em design gráfico, com foco em comunicação visual
 
 <br>
 
-<img src="assets/title-stats-v2.svg" alt="github stats" height="29" />
+<img src="assets/title-stats-v2.svg" alt="github stats" height="27" />
 
 <div align="center">
   <picture>
