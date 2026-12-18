@@ -15,7 +15,7 @@
 
 <br>
 
-## Sobre Mim
+## ✦︎ Sobre Mim
 
 Sou estudante de **Análise e Desenvolvimento de Sistemas** e estou construindo minha trajetória na área de tecnologia.
 Tenho interesse em desenvolvimento web, criação de interfaces e experiência do usuário.
