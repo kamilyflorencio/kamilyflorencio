@@ -53,10 +53,6 @@ Gosto de aprender na prática, desenvolver projetos e transformar ideias em solu
 
 `Visual Studio Code` · `GitHub`
 
-### Fundamentos Técnicos
-
-`Desenvolvimento Web` · `Criação de Interfaces` · `Experiência do Usuário (UX/UI)` · `Aprendizado na prática`
-
 ## Projetos em Destaque
 
 <div align="center">
