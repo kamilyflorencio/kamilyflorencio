@@ -57,7 +57,7 @@ Gosto de aprender na prática, desenvolver projetos e transformar ideias em solu
 
 <div align="center">
   <!-- 👉 COLE AQUI O LINK DO REPOSITÓRIO DO PETAL HOUSE: troque o # do href abaixo pelo link -->
-  <a href="#">
+  <a href="https://github.com/kamilyflorencio/Petal_House-Floricultura">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/project-petal-dark-v2.svg">
       <img src="assets/project-petal-light-v2.svg" alt="Petal House" width="48%" />
