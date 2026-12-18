@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v6.svg">
-    <img src="assets/banner-light-v6.svg" alt="hello world - Kamily" width="640" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-vscode-dark-v1.svg">
+    <img src="assets/banner-vscode-light-v1.svg" alt="hello world - Kamily" width="640" />
   </picture>
 </div>
 
