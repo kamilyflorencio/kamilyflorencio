@@ -5,8 +5,10 @@
   </picture>
 </div>
 
+<br>
+
 <div align="center">
-  <a href="https://www.linkedin.com/in/kamily-florencio"><img src="https://img.shields.io/badge/LinkedIn-Conectar-DD8699?style=flat-square&labelColor=2D2229" alt="LinkedIn - Conectar" height="25" /></a>
+  <a href="https://www.linkedin.com/in/kamily-florencio"><img src="https://img.shields.io/badge/LinkedIn-Conectar-DD8699?style=flat-square&labelColor=2D2229" alt="LinkedIn - Conectar" height="28" /></a>
   <a href="https://github.com/kamilyflorencio?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Reposit%C3%B3rios-DD8699?style=flat-square&logo=github&logoColor=white&labelColor=2D2229" alt="GitHub - Repositórios" height="28" /></a>
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ktakunoflorencio@gmail.com"><img src="https://img.shields.io/badge/E--mail-Contato-DD8699?style=flat-square&logo=gmail&logoColor=white&labelColor=2D2229" alt="E-mail - Contato" height="28" /></a>
 </div>
