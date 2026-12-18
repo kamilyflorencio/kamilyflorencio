@@ -23,7 +23,7 @@ Tenho interesse em desenvolvimento web, criação de interfaces e experiência d
 Atualmente, estudo HTML, CSS, JavaScript, Python, C e SQL, além de explorar ferramentas de design como Figma e Canva.
 Gosto de aprender na prática, desenvolver projetos e transformar ideias em soluções digitais.
 
-## Tecnologias
+## ⚒️ Tecnologias
 
 ### Linguagens e Marcação
 
@@ -53,7 +53,7 @@ Gosto de aprender na prática, desenvolver projetos e transformar ideias em solu
 
 `Visual Studio Code` · `GitHub`
 
-## Projetos em Destaque
+## 📂 Projetos em Destaque
 
 <div align="center">
   <!-- 👉 COLE AQUI O LINK DO REPOSITÓRIO DO PETAL HOUSE: troque o # do href abaixo pelo link -->
