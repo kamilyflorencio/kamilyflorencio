@@ -17,11 +17,11 @@
 
 ## ✦︎ Sobre Mim
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas** e estou construindo minha trajetória na área de tecnologia.
-Tenho interesse em desenvolvimento web, criação de interfaces e experiência do usuário.
+Sou estudante de **Análise e Desenvolvimento de Sistemas** e desenvolvedora Web Front-end em formação. Tenho interesse na criação de 
+sites e interfaces e busco ampliar meus conhecimentos em outras áreas da TI, como Back-end.
 
-Atualmente, estudo HTML, CSS, JavaScript, Python, C e SQL, além de explorar ferramentas de design como Figma e Canva.
-Gosto de aprender na prática, desenvolver projetos e transformar ideias em soluções digitais.
+Também tenho conhecimentos em design gráfico, com foco em comunicação visual, identidades visuais e materiais gráficos. Gosto dessa
+área e pretendo continuar aprimorando minhas habilidades, explorando também UI/UX Design.
 
 ## ⚒️ Tecnologias
 
@@ -65,7 +65,7 @@ Gosto de aprender na prática, desenvolver projetos e transformar ideias em solu
   </a>
   &nbsp;
   <!-- 👉 COLE AQUI O LINK DO REPOSITÓRIO DO ALIMENTAAÇÃO: troque o # do href abaixo pelo link -->
-  <a href="#">
+  <a href="https://github.com/kamilyflorencio/AlimentaAcao">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/project-alimenta-dark-v2.svg">
       <img src="assets/project-alimenta-light-v2.svg" alt="AlimentaAção" width="48%" />
