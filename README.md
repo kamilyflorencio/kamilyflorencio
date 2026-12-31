@@ -9,7 +9,7 @@
 <!-- ✏️ REESCREVA: a frase acima é um exemplo (seu lema) -->
 
 <div align="center">
-  <a href="https://github.com/kamilyflorencio?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-KAMILYFLORENCIO-AB92BF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub - repositórios" /></a>
+  <a href="https://github.com/kamilyflorencio?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-REPOSITÓRIOS-AB92BF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub - repositórios" /></a>
   <a href="https://www.linkedin.com/in/kamily-florencio"><img src="https://img.shields.io/badge/LINKEDIN-KAMILY%20FLORENCIO-AB92BF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ktakunoflorencio@gmail.com"><img src="https://img.shields.io/badge/GMAIL-CONTATO-AB92BF?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail - contato" /></a>
 </div>
