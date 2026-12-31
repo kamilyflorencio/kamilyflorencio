@@ -1,74 +1,71 @@
 <div align="center">
+  <img src="assets/hello-world-v1.svg" alt="Hello World!" width="440" />
+</div>
+
+<p align="center"><b>Desenvolvimento Web · UX/UI · Criação de Interfaces</b></p>
+<!-- ✏️ REESCREVA: a linha acima é um exemplo (suas áreas de interesse) -->
+
+<p align="center"><i>Transformando ideias em experiências digitais.</i></p>
+<!-- ✏️ REESCREVA: a frase acima é um exemplo (seu lema) -->
+
+<div align="center">
+  <a href="https://github.com/kamilyflorencio?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-KAMILYFLORENCIO-AB92BF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub - repositórios" /></a>
+  <a href="https://www.linkedin.com/in/kamily-florencio"><img src="https://img.shields.io/badge/LINKEDIN-KAMILY%20FLORENCIO-AB92BF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ktakunoflorencio@gmail.com"><img src="https://img.shields.io/badge/GMAIL-CONTATO-AB92BF?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail - contato" /></a>
+</div>
+
+<br>
+
+## 🌸 Sobre Mim
+
+<!-- ✏️ REESCREVA: os valores do bloco abaixo são exemplos, troque pelos seus -->
+```yaml
+nome: Kamily
+pronomes: ela/dela
+função: Estudante de Análise e Desenvolvimento de Sistemas
+mentalidade: Transformar ideias em soluções, um projeto de cada vez
+interesses: Desenvolvimento web, interfaces e UX/UI
+mundo_pequeno: Meu gatinho, café quentinho e noites tranquilas
+vibe: Quarto aconchegante, música calma & código ♡
+```
+
+Sou estudante de **Análise e Desenvolvimento de Sistemas** e estou construindo minha trajetória na área de tecnologia.
+Tenho interesse em desenvolvimento web, criação de interfaces e experiência do usuário.
+
+Atualmente, estudo HTML, CSS, JavaScript, Python, C e SQL, além de explorar ferramentas de design como Figma e Canva.
+Gosto de aprender na prática, desenvolver projetos e transformar ideias em soluções digitais.
+
+## 🛠️ Tecnologias
+
+<h3 align="center">Linguagens e Ferramentas</h3>
+
+<p align="center">
+  <img src="assets/tech-html5.svg" alt="HTML5" width="48" height="48" />&nbsp;
+  <img src="assets/tech-css3.svg" alt="CSS3" width="48" height="48" />&nbsp;
+  <img src="assets/tech-javascript-v2.svg" alt="JavaScript" width="48" height="48" />&nbsp;
+  <img src="assets/tech-python.svg" alt="Python" width="48" height="48" />&nbsp;
+  <img src="assets/tech-c.svg" alt="C" width="48" height="48" />&nbsp;
+  <img src="assets/tech-figma-v2.svg" alt="Figma" width="48" height="48" />&nbsp;
+  <img src="assets/tech-vscode.svg" alt="Visual Studio Code" width="48" height="48" />&nbsp;
+  <img src="assets/tech-github.svg" alt="GitHub" width="48" height="48" />
+</p>
+
+<h3 align="center">Análises do GitHub</h3>
+
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v8.svg">
-    <img src="assets/banner-light-v8.svg" alt="hello world - Kamily" width="640" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=kamilyflorencio&show_icons=true&hide_border=true&locale=pt-br&custom_title=Estat%C3%ADsticas%20do%20GitHub%20da%20Kamily&title_color=AB92BF&icon_color=AB92BF&ring_color=AB92BF&text_color=C9D1D9&bg_color=00000000">
+    <img src="https://github-readme-stats.vercel.app/api?username=kamilyflorencio&show_icons=true&hide_border=true&locale=pt-br&custom_title=Estat%C3%ADsticas%20do%20GitHub%20da%20Kamily&title_color=AB92BF&icon_color=AB92BF&ring_color=AB92BF&text_color=3D3A4A&bg_color=00000000" alt="Estatísticas do GitHub da Kamily" height="170" />
   </picture>
-</div>
+  &nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kamilyflorencio&layout=compact&hide_border=true&locale=pt-br&custom_title=Linguagens%20Mais%20Usadas&title_color=AB92BF&text_color=C9D1D9&bg_color=00000000">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kamilyflorencio&layout=compact&hide_border=true&locale=pt-br&custom_title=Linguagens%20Mais%20Usadas&title_color=AB92BF&text_color=3D3A4A&bg_color=00000000" alt="Linguagens mais usadas" height="170" />
+  </picture>
+</p>
 
-<br>
+---
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/kamily-florencio"><img src="https://img.shields.io/badge/LinkedIn-Conectar-DD8699?style=flat-square&labelColor=2D2229" alt="LinkedIn - Conectar" height="28" /></a>
-  <a href="https://github.com/kamilyflorencio?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Reposit%C3%B3rios-DD8699?style=flat-square&logo=github&logoColor=white&labelColor=2D2229" alt="GitHub - Repositórios" height="28" /></a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ktakunoflorencio@gmail.com"><img src="https://img.shields.io/badge/E--mail-Contato-DD8699?style=flat-square&logo=gmail&logoColor=white&labelColor=2D2229" alt="E-mail - Contato" height="28" /></a>
-</div>
-
-<br>
-
-## ✦︎ Sobre Mim
-
-Sou estudante de **Análise e Desenvolvimento de Sistemas** e desenvolvedora Web Front-end em formação. Tenho interesse na criação de 
-sites e interfaces e busco ampliar meus conhecimentos em outras áreas da TI, como Back-end.
-
-Também tenho conhecimentos em design gráfico, com foco em comunicação visual, identidades visuais e materiais gráficos. Gosto dessa
-área e pretendo continuar aprimorando minhas habilidades, explorando também UI/UX Design.
-
-## ⚒️ Tecnologias
-
-### Linguagens e Marcação
-
-<img src="assets/tech-html5.svg" alt="HTML5" width="56" height="56" />&nbsp;
-<img src="assets/tech-css3.svg" alt="CSS3" width="56" height="56" />&nbsp;
-<img src="assets/tech-javascript.svg" alt="JavaScript" width="56" height="56" />&nbsp;
-<img src="assets/tech-python.svg" alt="Python" width="56" height="56" />&nbsp;
-<img src="assets/tech-c.svg" alt="C" width="56" height="56" />&nbsp;
-<img src="assets/tech-sql.svg" alt="SQL" width="56" height="56" />
-
-**Programação:** `JavaScript` · `Python` · `C` · `SQL`  
-**Marcação e Estilo:** `HTML5` · `CSS3`
-
-### Design
-
-<img src="assets/tech-figma-v2.svg" alt="Figma" width="56" height="56" />&nbsp;
-<img src="assets/tech-canva.svg" alt="Canva" width="56" height="56" />&nbsp;
-<img src="assets/tech-uxui.svg" alt="UX/UI" width="56" height="56" />
-
-**Ferramentas de design:** `Figma` · `Canva`  
-**Foco:** `UX/UI`
-
-### IDEs e Ferramentas de Desenvolvimento
-
-<img src="assets/tech-vscode.svg" alt="Visual Studio Code" width="56" height="56" />&nbsp;
-<img src="assets/tech-github.svg" alt="GitHub" width="56" height="56" />
-
-`Visual Studio Code` · `GitHub`
-
-## 📂 Projetos em Destaque
-
-<div align="center">
-  <!-- 👉 COLE AQUI O LINK DO REPOSITÓRIO DO PETAL HOUSE: troque o # do href abaixo pelo link -->
-  <a href="https://github.com/kamilyflorencio/Petal_House-Floricultura">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/project-petal-dark-v2.svg">
-      <img src="assets/project-petal-light-v2.svg" alt="Petal House" width="48%" />
-    </picture>
-  </a>
-  &nbsp;
-  <!-- 👉 COLE AQUI O LINK DO REPOSITÓRIO DO ALIMENTAAÇÃO: troque o # do href abaixo pelo link -->
-  <a href="https://github.com/kamilyflorencio/AlimentaAcao">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/project-alimenta-dark-v2.svg">
-      <img src="assets/project-alimenta-light-v2.svg" alt="AlimentaAção" width="48%" />
-    </picture>
-  </a>
-</div>
+<p align="center"><b>🌙 Obrigada pela visita ao meu cantinho do GitHub!</b></p>
+<p align="center"><i>Continue curiosa. Continue construindo. Crie algo incrível.</i></p>
+<!-- ✏️ REESCREVA: a frase motivacional acima é um exemplo -->
