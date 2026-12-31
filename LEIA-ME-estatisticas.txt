@@ -1,0 +1,40 @@
+COMO COLOCAR AS ESTATÍSTICAS DO GITHUB PARA FUNCIONAR (passo a passo)
+=====================================================================
+
+Este arquivo é só um guia: NÃO precisa enviar ele para o repositório.
+
+O que vai para o repositório kamilyflorencio/kamilyflorencio:
+  - README.md
+  - pasta assets
+  - pasta stats        (cartões de estatísticas; o GitHub atualiza sozinho depois)
+  - pasta .github      (o "robozinho" que atualiza os cartões todo dia)
+
+PASSO 1 - Enviar os arquivos
+  No site do GitHub, abra o repositório > Add file > Upload files e arraste
+  o README.md e as pastas assets, stats e .github.
+
+  ATENÇÃO: a pasta ".github" começa com ponto e fica ESCONDIDA em alguns
+  computadores (Mac, por exemplo). Se você não conseguir ver ou arrastar:
+    1) Abra o repositório > Add file > Create new file.
+    2) No nome do arquivo digite:  .github/workflows/atualizar-estatisticas.yml
+       (ao digitar a "/" o GitHub cria a pasta).
+    3) Cole o conteúdo do arquivo atualizar-estatisticas.yml que está dentro da pasta
+       .github/workflows e clique em Commit changes.
+    4) Repita com o nome:  .github/scripts/gerar_estatisticas.py
+       colando o conteúdo do arquivo gerar_estatisticas.py.
+
+PASSO 2 - Rodar a primeira vez
+  Ao enviar o script, o robozinho roda sozinho em alguns segundos.
+  Se não rodar: aba Actions > "Atualizar estatísticas do GitHub" >
+  Run workflow > Run workflow.
+  Quando terminar (bolinha verde), atualize o seu perfil com Ctrl+F5:
+  os cartões já aparecem com os seus números.
+
+SE DER ERRO (bolinha vermelha) NA ABA ACTIONS
+  Vá em Settings > Actions > General > Workflow permissions e marque
+  "Read and write permissions". Depois rode de novo (Run workflow).
+  Se continuar, me mande um print da tela do erro.
+
+DEPOIS DISSO
+  Os cartões se atualizam todo dia sozinhos. Para atualizar na hora:
+  Actions > Atualizar estatísticas do GitHub > Run workflow.

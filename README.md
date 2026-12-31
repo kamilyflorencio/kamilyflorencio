@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hello-world-v1.svg" alt="Hello World!" width="440" />
+  <img src="assets/hello-world-v2.svg" alt="Hello World!" width="440" />
 </div>
 
 <p align="center"><b>Desenvolvimento Web · UX/UI · Criação de Interfaces</b></p>
@@ -54,13 +54,13 @@ Gosto de aprender na prática, desenvolver projetos e transformar ideias em solu
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=kamilyflorencio&show_icons=true&hide_border=true&locale=pt-br&custom_title=Estat%C3%ADsticas%20do%20GitHub%20da%20Kamily&title_color=AB92BF&icon_color=AB92BF&ring_color=AB92BF&text_color=C9D1D9&bg_color=00000000">
-    <img src="https://github-readme-stats.vercel.app/api?username=kamilyflorencio&show_icons=true&hide_border=true&locale=pt-br&custom_title=Estat%C3%ADsticas%20do%20GitHub%20da%20Kamily&title_color=AB92BF&icon_color=AB92BF&ring_color=AB92BF&text_color=3D3A4A&bg_color=00000000" alt="Estatísticas do GitHub da Kamily" height="170" />
+    <source media="(prefers-color-scheme: dark)" srcset="stats/estatisticas-escuro.svg">
+    <img src="stats/estatisticas-claro.svg" alt="Estatísticas do GitHub da Kamily" height="190" />
   </picture>
   &nbsp;&nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kamilyflorencio&layout=compact&hide_border=true&locale=pt-br&custom_title=Linguagens%20Mais%20Usadas&title_color=AB92BF&text_color=C9D1D9&bg_color=00000000">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kamilyflorencio&layout=compact&hide_border=true&locale=pt-br&custom_title=Linguagens%20Mais%20Usadas&title_color=AB92BF&text_color=3D3A4A&bg_color=00000000" alt="Linguagens mais usadas" height="170" />
+    <source media="(prefers-color-scheme: dark)" srcset="stats/linguagens-escuro.svg">
+    <img src="stats/linguagens-claro.svg" alt="Linguagens mais usadas" height="190" />
   </picture>
 </p>
 
