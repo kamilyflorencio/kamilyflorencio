@@ -22,7 +22,7 @@
 ```yaml
 nome: Kamily
 pronomes: ela/dela
-função: Estudante de Análise e Desenvolvimento de Sistemas
+funcao: Estudante de Análise e Desenvolvimento de Sistemas
 objetivo: Construir meu caminho na tecnologia e em outras áreas 
 interesses: Desenvolvimento web, Design Gráfico e UX/UI
 meu_mundo: Música, livros e dias tranquilos
