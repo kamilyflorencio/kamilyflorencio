@@ -29,11 +29,9 @@ meu_mundo: Música, livros e dias tranquilos
 vibe: Quarto aconchegante, criatividade & código 
 ```
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas** e estou construindo minha trajetória na área de tecnologia.
-Tenho interesse em desenvolvimento web, criação de interfaces e experiência do usuário.
+Sou estudante de **Análise e Desenvolvimento de Sistemas** e quero me tornar uma desenvolvedora Front-end. Mas também quero explorar outras áreas da TI, como Back-end, conhecer novas tecnologias e continuar ampliando meus conhecimentos.
 
-Atualmente, estudo HTML, CSS, JavaScript, Python, C e SQL, além de explorar ferramentas de design como Figma e Canva.
-Gosto de aprender na prática, desenvolver projetos e transformar ideias em soluções digitais.
+Tenho conhecimentos em **Design Gráfico e UX/UI** e busco aprimorar minhas habilidades na área também.
 
 ## 🛠️ Tecnologias
 
