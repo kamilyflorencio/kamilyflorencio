@@ -16,17 +16,17 @@
 
 <br>
 
-## 🌸 Sobre Mim
+## ✦︎ Sobre Mim
 
 <!-- ✏️ REESCREVA: os valores do bloco abaixo são exemplos, troque pelos seus -->
 ```yaml
 nome: Kamily
 pronomes: ela/dela
 função: Estudante de Análise e Desenvolvimento de Sistemas
-mentalidade: Transformar ideias em soluções, um projeto de cada vez
-interesses: Desenvolvimento web, interfaces e UX/UI
-mundo_pequeno: Meu gatinho, café quentinho e noites tranquilas
-vibe: Quarto aconchegante, música calma & código ♡
+objetivo: Construir meu caminho na tecnologia e em outras áreas 
+interesses: Desenvolvimento web, Design Gráfico e UX/UI
+meu_mundo: Música, livros e dias tranquilos
+vibe: Quarto aconchegante, criatividade & código 
 ```
 
 Sou estudante de **Análise e Desenvolvimento de Sistemas** e estou construindo minha trajetória na área de tecnologia.
@@ -66,6 +66,6 @@ Gosto de aprender na prática, desenvolver projetos e transformar ideias em solu
 
 ---
 
-<p align="center"><b>🌙 Obrigada pela visita ao meu cantinho do GitHub!</b></p>
-<p align="center"><i>Continue curiosa. Continue construindo. Crie algo incrível.</i></p>
+<p align="center"><b>🌙 Obrigada pela visita ao meu perfil do GitHub!</b></p>
+<p align="center"><i>One step at a time, one idea at a time</i></p>
 <!-- ✏️ REESCREVA: a frase motivacional acima é um exemplo -->
