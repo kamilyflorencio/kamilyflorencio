@@ -65,5 +65,5 @@ Tenho conhecimentos em **Design Gráfico e UX/UI** e busco aprimorar minhas habi
 ---
 
 <p align="center"><b>🌟 Obrigada pela visita ao meu perfil do GitHub!</b></p>
-<p align="center"><i>One step at a time, one idea at a time</i></p>
+<p align="center"><i>I'ma keep goin' on, 'cause I know I'm a champion.</i></p>
 <!-- ✏️ REESCREVA: a frase motivacional acima é um exemplo -->
