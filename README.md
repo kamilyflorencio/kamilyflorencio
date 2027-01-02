@@ -2,7 +2,7 @@
   <img src="assets/hello-world-v2.svg" alt="Hello World!" width="440" />
 </div>
 
-<p align="center"><b>Desenvolvimento Web · UX/UI · Web Design</b></p>
+<p align="center"><b>Desenvolvimento Web · UX/UI · Criação de Interfaces</b></p>
 <!-- ✏️ REESCREVA: a linha acima é um exemplo (suas áreas de interesse) -->
 
 <p align="center"><i>Transformando ideias em experiências digitais.</i></p>
@@ -24,7 +24,7 @@ nome: Kamily
 pronomes: ela/dela
 funcao: Estudante de Análise e Desenvolvimento de Sistemas
 objetivo: Construir meu caminho na tecnologia e em outras áreas 
-interesses: Desenvolvimento web, Design Gráfico e UX/UI
+interesses: Desenvolvimento web, Web Design, Design Gráfico e UX/UI
 meu_mundo: Música, livros e dias tranquilos
 vibe: Quarto aconchegante, criatividade & código 
 ```
