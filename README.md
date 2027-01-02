@@ -24,14 +24,14 @@ nome: Kamily
 pronomes: ela/dela
 funcao: Estudante de Análise e Desenvolvimento de Sistemas
 objetivo: Construir meu caminho na tecnologia e em outras áreas 
-interesses: Desenvolvimento web, Web Design, Design Gráfico e UX/UI
+interesses: Desenvolvimento web, Web Design e UX/UI
 meu_mundo: Música, livros e dias tranquilos
 vibe: Quarto aconchegante, criatividade & código 
 ```
 
 Sou estudante de **Análise e Desenvolvimento de Sistemas** e quero me tornar uma desenvolvedora Front-end. Mas também quero explorar outras áreas da TI, como Back-end, conhecer novas tecnologias e continuar ampliando meus conhecimentos.
 
-Tenho conhecimentos em **Design Gráfico e UX/UI** e busco aprimorar minhas habilidades na área também.
+Tenho experiência em **Design Gráfico e UX/UI** e busco aprimorar minhas habilidades na área também.
 
 ## 🛠️ Tecnologias
 
