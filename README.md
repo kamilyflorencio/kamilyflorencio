@@ -2,7 +2,7 @@
   <img src="assets/hello-world-v2.svg" alt="Hello World!" width="440" />
 </div>
 
-<p align="center"><b>Desenvolvimento Web · UX/UI · Criação de Interfaces</b></p>
+<p align="center"><b>Desenvolvimento Web · UX/UI · Web Design</b></p>
 <!-- ✏️ REESCREVA: a linha acima é um exemplo (suas áreas de interesse) -->
 
 <p align="center"><i>Transformando ideias em experiências digitais.</i></p>
